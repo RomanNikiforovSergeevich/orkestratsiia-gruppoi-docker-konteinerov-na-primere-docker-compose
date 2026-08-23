@@ -1,0 +1,8 @@
+cat > docker-compose.yaml <<'EOF'
+version: "3"
+services:
+  registry:
+    image: registry:2
+    ports:
+      - "5000:5000"
+EOF
